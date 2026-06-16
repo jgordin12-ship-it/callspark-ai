@@ -1,2 +1,2 @@
 # callspark-ai
-AI receptionist  for electricians.
+Never miss another electrical job call. This AI receptionist answers, qualifies leads, and texts you job details instantly
